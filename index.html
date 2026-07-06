@@ -1,0 +1,324 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Send List — Orlando Web Studio</title>
+<style>
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+body{font-family:-apple-system,Segoe UI,Roboto,sans-serif;background:#0d1117;color:#e6edf3;padding:14px 12px 60px;max-width:560px;margin:0 auto}
+h1{font-size:20px;margin:4px 0 2px}
+.hint{color:#8b949e;font-size:13px;line-height:1.5;margin-bottom:6px}
+.count{position:sticky;top:0;background:#0d1117;padding:8px 0;font-size:14px;color:#7ee787;font-weight:600;z-index:2}
+.card{background:#161b22;border:1px solid #30363d;border-radius:14px;padding:14px;margin:10px 0}
+.card.sent{opacity:.4}
+.hd{display:flex;gap:10px;align-items:center;margin-bottom:10px}
+.n{background:#21262d;color:#7ee787;min-width:30px;height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700}
+.biz{font-weight:600;font-size:16px}.sub{color:#8b949e;font-size:13px}
+.tag{font-size:11px;font-weight:600;color:#fff;padding:3px 8px;border-radius:20px;white-space:nowrap}
+.btn{display:block;width:100%;text-align:center;text-decoration:none;border-radius:10px;padding:13px;font-size:15px;font-weight:600;border:none;cursor:pointer}
+.text{background:#238636;color:#fff;margin-bottom:8px}
+.done{background:#21262d;color:#e6edf3}
+</style></head><body>
+<h1>Send list — 59 leads</h1>
+<p class="hint">Abra no <b>Safari do iPhone</b>. Cada mensagem já é <b>personalizada</b> (nome + se tem site ou não). Toque <b>Text this lead</b> → envie → marque <b>Sent</b>. Espace 5-10 por vez.</p>
+<div class="count" id="count"></div>
+<div class="card" data-id="932">
+  <div class="hd"><span class="n">01</span><div style="flex:1"><div class="biz">GreatJobPro</div><div class="sub">Winter Garden · (407) 928-2738</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+14079282738&body=Hi!%20Is%20this%20GreatJobPro%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20noticed%20you%20don't%20have%20a%20website%20yet%2C%20so%20I%20actually%20built%20you%20a%20quick%20one%20to%20show%20what%20it%20could%20look%20like%20for%20your%20cleaning%20business.%20Want%20me%20to%20send%20it%3F%20Free%2C%20no%20catch%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('932',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="933">
+  <div class="hd"><span class="n">02</span><div style="flex:1"><div class="biz">Shalom House Services</div><div class="sub">Winter Garden · (407) 686-0054</div></div><span class="tag" style="background:#1f6feb">🔁 has site → redesign</span></div>
+  <a class="btn text" href="sms:+14076860054&body=Hey%20Shalom%20House%20Services!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20I%20saw%20cleaningshalom.com%20and%20redesigned%20it%20into%20something%20sharper%20for%20your%20cleaning%20business%20%E2%80%94%20free%20to%20look%20at.%20Want%20me%20to%20send%20it%20over%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('933',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="934">
+  <div class="hd"><span class="n">03</span><div style="flex:1"><div class="biz">Cleanieup</div><div class="sub">Winter Garden · (689) 220-2800</div></div><span class="tag" style="background:#1f6feb">🔁 has site → redesign</span></div>
+  <a class="btn text" href="sms:+16892202800&body=Hi!%20Is%20this%20Cleanieup%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20came%20across%20your%20website%20(cleanieup.com)%20and%20actually%20put%20together%20a%20cleaner%2C%20more%20modern%20version%20for%20you%2C%20just%20to%20show%20you.%20Want%20a%20quick%20look%3F%20No%20charge%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('934',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="935">
+  <div class="hd"><span class="n">04</span><div style="flex:1"><div class="biz">Four Seasons Cleaning PRO 360</div><div class="sub">Winter Garden · (419) 820-0773</div></div><span class="tag" style="background:#8957e5">📷 IG only</span></div>
+  <a class="btn text" href="sms:+14198200773&body=Hi!%20Is%20this%20Four%20Seasons%20Cleaning%20PRO%20360%3F%20I'm%20Wagner%2C%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20found%20you%20on%20Instagram%20but%20couldn't%20find%20a%20website%20%E2%80%94%20so%20I%20built%20you%20a%20quick%20one%20to%20show%20what%20it%20could%20look%20like%20for%20your%20cleaning%20business.%20Want%20to%20see%20it%3F%20Free%2C%20no%20catch%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('935',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="937">
+  <div class="hd"><span class="n">05</span><div style="flex:1"><div class="biz">The Cleaning Company</div><div class="sub">Winter Garden · (407) 990-8810</div></div><span class="tag" style="background:#1f6feb">🔁 has site → redesign</span></div>
+  <a class="btn text" href="sms:+14079908810&body=Hi!%20Is%20this%20The%20Cleaning%20Company%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20came%20across%20your%20website%20(cleaningcompanyonline.com)%20and%20actually%20put%20together%20a%20cleaner%2C%20more%20modern%20version%20for%20you%2C%20just%20to%20show%20you.%20Want%20a%20quick%20look%3F%20No%20charge%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('937',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="938">
+  <div class="hd"><span class="n">06</span><div style="flex:1"><div class="biz">Nichole's Cleaning Service</div><div class="sub">Windermere · (352) 362-9143</div></div><span class="tag" style="background:#1f6feb">🔁 has site → redesign</span></div>
+  <a class="btn text" href="sms:+13523629143&body=Hey%20Nichole's%20Cleaning%20Service!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20I%20saw%20nicholescleaningservice.com%20and%20redesigned%20it%20into%20something%20sharper%20for%20your%20cleaning%20business%20%E2%80%94%20free%20to%20look%20at.%20Want%20me%20to%20send%20it%20over%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('938',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="939">
+  <div class="hd"><span class="n">07</span><div style="flex:1"><div class="biz">Sunshine Cleaning Professional LLC</div><div class="sub">Winter Garden · (346) 282-1032</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+13462821032&body=Hi!%20Is%20this%20Sunshine%20Cleaning%20Professional%20LLC%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20noticed%20you%20don't%20have%20a%20website%20yet%2C%20so%20I%20actually%20built%20you%20a%20quick%20one%20to%20show%20what%20it%20could%20look%20like%20for%20your%20cleaning%20business.%20Want%20me%20to%20send%20it%3F%20Free%2C%20no%20catch%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('939',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="941">
+  <div class="hd"><span class="n">08</span><div style="flex:1"><div class="biz">Clovers Cleaning Services</div><div class="sub">Winter Garden · (407) 866-5890</div></div><span class="tag" style="background:#1f6feb">🔁 has site → redesign</span></div>
+  <a class="btn text" href="sms:+14078665890&body=Hey%20Clovers%20Cleaning%20Services!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20I%20saw%20cloverscleaning.com%20and%20redesigned%20it%20into%20something%20sharper%20for%20your%20cleaning%20business%20%E2%80%94%20free%20to%20look%20at.%20Want%20me%20to%20send%20it%20over%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('941',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="942">
+  <div class="hd"><span class="n">09</span><div style="flex:1"><div class="biz">Tidy Pro Cleaners</div><div class="sub">Winter Garden · (689) 229-0871</div></div><span class="tag" style="background:#1f6feb">🔁 has site → redesign</span></div>
+  <a class="btn text" href="sms:+16892290871&body=Hi!%20Is%20this%20Tidy%20Pro%20Cleaners%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20came%20across%20your%20website%20(tidyprocleaners.com)%20and%20actually%20put%20together%20a%20cleaner%2C%20more%20modern%20version%20for%20you%2C%20just%20to%20show%20you.%20Want%20a%20quick%20look%3F%20No%20charge%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('942',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="943">
+  <div class="hd"><span class="n">10</span><div style="flex:1"><div class="biz">Rodrigues Keep Clean</div><div class="sub">Winter Garden · (407) 840-7841</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+14078407841&body=Hey%20Rodrigues%20Keep%20Clean!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20Couldn't%20find%20a%20website%20for%20your%20cleaning%20business%2C%20so%20I%20put%20one%20together%20to%20show%20you%20%E2%80%94%20free.%20Want%20a%20quick%20look%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('943',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="944">
+  <div class="hd"><span class="n">11</span><div style="flex:1"><div class="biz">The Winter Garden Cleaning Company LLC</div><div class="sub">Winter Garden · (352) 223-1809</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+13522231809&body=Hi!%20Is%20this%20The%20Winter%20Garden%20Cleaning%20Company%20LLC%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20noticed%20you%20don't%20have%20a%20website%20yet%2C%20so%20I%20actually%20built%20you%20a%20quick%20one%20to%20show%20what%20it%20could%20look%20like%20for%20your%20cleaning%20business.%20Want%20me%20to%20send%20it%3F%20Free%2C%20no%20catch%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('944',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="945">
+  <div class="hd"><span class="n">12</span><div style="flex:1"><div class="biz">Cipriano Cleaning Services</div><div class="sub">Windermere · (407) 885-8965</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+14078858965&body=Hey%20Cipriano%20Cleaning%20Services!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20Couldn't%20find%20a%20website%20for%20your%20cleaning%20business%2C%20so%20I%20put%20one%20together%20to%20show%20you%20%E2%80%94%20free.%20Want%20a%20quick%20look%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('945',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="948">
+  <div class="hd"><span class="n">13</span><div style="flex:1"><div class="biz">Nature Cleaning Services</div><div class="sub">Orlando · (321) 299-4914</div></div><span class="tag" style="background:#1f6feb">🔁 has site → redesign</span></div>
+  <a class="btn text" href="sms:+13212994914&body=Hi!%20Is%20this%20Nature%20Cleaning%20Services%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20came%20across%20your%20website%20(naturecleans.com)%20and%20actually%20put%20together%20a%20cleaner%2C%20more%20modern%20version%20for%20you%2C%20just%20to%20show%20you.%20Want%20a%20quick%20look%3F%20No%20charge%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('948',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="954">
+  <div class="hd"><span class="n">14</span><div style="flex:1"><div class="biz">Cleaning Patrol</div><div class="sub">Windermere · (407) 346-5412</div></div><span class="tag" style="background:#1f6feb">🔁 has site → redesign</span></div>
+  <a class="btn text" href="sms:+14073465412&body=Hey%20Cleaning%20Patrol!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20I%20saw%20cleaningpatrolusa.com%20and%20redesigned%20it%20into%20something%20sharper%20for%20your%20cleaning%20business%20%E2%80%94%20free%20to%20look%20at.%20Want%20me%20to%20send%20it%20over%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('954',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="955">
+  <div class="hd"><span class="n">15</span><div style="flex:1"><div class="biz">Rick &amp; Nana Cleaning Services LLC</div><div class="sub">Windermere · (407) 694-0758</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+14076940758&body=Hi!%20Is%20this%20Rick%20%26%20Nana%20Cleaning%20Services%20LLC%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20noticed%20you%20don't%20have%20a%20website%20yet%2C%20so%20I%20actually%20built%20you%20a%20quick%20one%20to%20show%20what%20it%20could%20look%20like%20for%20your%20cleaning%20business.%20Want%20me%20to%20send%20it%3F%20Free%2C%20no%20catch%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('955',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="956">
+  <div class="hd"><span class="n">16</span><div style="flex:1"><div class="biz">Bubble Pink Solutions</div><div class="sub">Windermere · (407) 470-5358</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+14074705358&body=Hey%20Bubble%20Pink%20Solutions!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20Couldn't%20find%20a%20website%20for%20your%20cleaning%20business%2C%20so%20I%20put%20one%20together%20to%20show%20you%20%E2%80%94%20free.%20Want%20a%20quick%20look%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('956',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="957">
+  <div class="hd"><span class="n">17</span><div style="flex:1"><div class="biz">Empire Cleaning FL</div><div class="sub">Windermere · (407) 686-2102</div></div><span class="tag" style="background:#1f6feb">🔁 has site → redesign</span></div>
+  <a class="btn text" href="sms:+14076862102&body=Hi!%20Is%20this%20Empire%20Cleaning%20FL%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20came%20across%20your%20website%20(empirecleanfl.com)%20and%20actually%20put%20together%20a%20cleaner%2C%20more%20modern%20version%20for%20you%2C%20just%20to%20show%20you.%20Want%20a%20quick%20look%3F%20No%20charge%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('957',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="958">
+  <div class="hd"><span class="n">18</span><div style="flex:1"><div class="biz">Positive Crews Cleaning Works</div><div class="sub">Windermere · (301) 332-4125</div></div><span class="tag" style="background:#1f6feb">🔁 has site → redesign</span></div>
+  <a class="btn text" href="sms:+13013324125&body=Hey%20Positive%20Crews%20Cleaning%20Works!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20I%20saw%20positivecrews.com%20and%20redesigned%20it%20into%20something%20sharper%20for%20your%20cleaning%20business%20%E2%80%94%20free%20to%20look%20at.%20Want%20me%20to%20send%20it%20over%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('958',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="960">
+  <div class="hd"><span class="n">19</span><div style="flex:1"><div class="biz">Loves Royal Cleaning LLC</div><div class="sub">Winter Garden · (863) 271-6823</div></div><span class="tag" style="background:#1f6feb">🔁 has site → redesign</span></div>
+  <a class="btn text" href="sms:+18632716823&body=Hi!%20Is%20this%20Loves%20Royal%20Cleaning%20LLC%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20came%20across%20your%20website%20(loves-royal-cleaning-llc.square.site)%20and%20actually%20put%20together%20a%20cleaner%2C%20more%20modern%20version%20for%20you%2C%20just%20to%20show%20you.%20Want%20a%20quick%20look%3F%20No%20charge%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('960',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="962">
+  <div class="hd"><span class="n">20</span><div style="flex:1"><div class="biz">A Brilliant Clean</div><div class="sub">Winter Garden · (352) 708-6351</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+13527086351&body=Hey%20A%20Brilliant%20Clean!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20Couldn't%20find%20a%20website%20for%20your%20cleaning%20business%2C%20so%20I%20put%20one%20together%20to%20show%20you%20%E2%80%94%20free.%20Want%20a%20quick%20look%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('962',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="963">
+  <div class="hd"><span class="n">21</span><div style="flex:1"><div class="biz">Affordable Cleaning &amp; Concierge</div><div class="sub">Winter Garden · (407) 680-8140</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+14076808140&body=Hi!%20Is%20this%20Affordable%20Cleaning%20%26%20Concierge%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20noticed%20you%20don't%20have%20a%20website%20yet%2C%20so%20I%20actually%20built%20you%20a%20quick%20one%20to%20show%20what%20it%20could%20look%20like%20for%20your%20cleaning%20business.%20Want%20me%20to%20send%20it%3F%20Free%2C%20no%20catch%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('963',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="964">
+  <div class="hd"><span class="n">22</span><div style="flex:1"><div class="biz">Eddie's Cleaning Services</div><div class="sub">Winter Garden · (407) 607-7893</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+14076077893&body=Hey%20Eddie's%20Cleaning%20Services!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20Couldn't%20find%20a%20website%20for%20your%20cleaning%20business%2C%20so%20I%20put%20one%20together%20to%20show%20you%20%E2%80%94%20free.%20Want%20a%20quick%20look%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('964',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="965">
+  <div class="hd"><span class="n">23</span><div style="flex:1"><div class="biz">Green Cleaning Orlando</div><div class="sub">Winter Garden · (407) 476-6077</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+14074766077&body=Hi!%20Is%20this%20Green%20Cleaning%20Orlando%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20noticed%20you%20don't%20have%20a%20website%20yet%2C%20so%20I%20actually%20built%20you%20a%20quick%20one%20to%20show%20what%20it%20could%20look%20like%20for%20your%20cleaning%20business.%20Want%20me%20to%20send%20it%3F%20Free%2C%20no%20catch%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('965',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="966">
+  <div class="hd"><span class="n">24</span><div style="flex:1"><div class="biz">Her Majesty Cleaning Services</div><div class="sub">Winter Garden · (407) 280-2288</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+14072802288&body=Hey%20Her%20Majesty%20Cleaning%20Services!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20Couldn't%20find%20a%20website%20for%20your%20cleaning%20business%2C%20so%20I%20put%20one%20together%20to%20show%20you%20%E2%80%94%20free.%20Want%20a%20quick%20look%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('966',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="967">
+  <div class="hd"><span class="n">25</span><div style="flex:1"><div class="biz">Morgan's Cleaning Service</div><div class="sub">Winter Garden · (407) 625-9202</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+14076259202&body=Hi!%20Is%20this%20Morgan's%20Cleaning%20Service%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20noticed%20you%20don't%20have%20a%20website%20yet%2C%20so%20I%20actually%20built%20you%20a%20quick%20one%20to%20show%20what%20it%20could%20look%20like%20for%20your%20cleaning%20business.%20Want%20me%20to%20send%20it%3F%20Free%2C%20no%20catch%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('967',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="968">
+  <div class="hd"><span class="n">26</span><div style="flex:1"><div class="biz">Shirley's Cleaning</div><div class="sub">Winter Garden · (631) 455-5524</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+16314555524&body=Hey%20Shirley's%20Cleaning!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20Couldn't%20find%20a%20website%20for%20your%20cleaning%20business%2C%20so%20I%20put%20one%20together%20to%20show%20you%20%E2%80%94%20free.%20Want%20a%20quick%20look%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('968',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="969">
+  <div class="hd"><span class="n">27</span><div style="flex:1"><div class="biz">Three Lil Cheetahs Commercial Cleaning, LLC</div><div class="sub">Winter Garden · (407) 212-5983</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+14072125983&body=Hi!%20Is%20this%20Three%20Lil%20Cheetahs%20Commercial%20Cleaning%2C%20LLC%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20noticed%20you%20don't%20have%20a%20website%20yet%2C%20so%20I%20actually%20built%20you%20a%20quick%20one%20to%20show%20what%20it%20could%20look%20like%20for%20your%20cleaning%20business.%20Want%20me%20to%20send%20it%3F%20Free%2C%20no%20catch%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('969',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="970">
+  <div class="hd"><span class="n">28</span><div style="flex:1"><div class="biz">YOPA Cleaning &amp; Concierge</div><div class="sub">Winter Garden · (407) 201-7814</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+14072017814&body=Hey%20YOPA%20Cleaning%20%26%20Concierge!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20Couldn't%20find%20a%20website%20for%20your%20cleaning%20business%2C%20so%20I%20put%20one%20together%20to%20show%20you%20%E2%80%94%20free.%20Want%20a%20quick%20look%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('970',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="971">
+  <div class="hd"><span class="n">29</span><div style="flex:1"><div class="biz">Evergreen Clean Team</div><div class="sub">Winter Garden · (863) 877-9098</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+18638779098&body=Hi!%20Is%20this%20Evergreen%20Clean%20Team%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20noticed%20you%20don't%20have%20a%20website%20yet%2C%20so%20I%20actually%20built%20you%20a%20quick%20one%20to%20show%20what%20it%20could%20look%20like%20for%20your%20cleaning%20business.%20Want%20me%20to%20send%20it%3F%20Free%2C%20no%20catch%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('971',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="977">
+  <div class="hd"><span class="n">30</span><div style="flex:1"><div class="biz">Humble House Cleaning</div><div class="sub">Winter Garden · (407) 680-1086</div></div><span class="tag" style="background:#1f6feb">🔁 has site → redesign</span></div>
+  <a class="btn text" href="sms:+14076801086&body=Hey%20Humble%20House%20Cleaning!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20I%20saw%20humblehousecleaning.com%20and%20redesigned%20it%20into%20something%20sharper%20for%20your%20cleaning%20business%20%E2%80%94%20free%20to%20look%20at.%20Want%20me%20to%20send%20it%20over%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('977',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="940">
+  <div class="hd"><span class="n">31</span><div style="flex:1"><div class="biz">Super Cleaning Services</div><div class="sub">Ocoee · (407) 728-2431</div></div><span class="tag" style="background:#1f6feb">🔁 has site → redesign</span></div>
+  <a class="btn text" href="sms:+14077282431&body=Hi!%20Is%20this%20Super%20Cleaning%20Services%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20came%20across%20your%20website%20(supercleaningservicesusa.com)%20and%20actually%20put%20together%20a%20cleaner%2C%20more%20modern%20version%20for%20you%2C%20just%20to%20show%20you.%20Want%20a%20quick%20look%3F%20No%20charge%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('940',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="946">
+  <div class="hd"><span class="n">32</span><div style="flex:1"><div class="biz">Pretty by Priscilla Cleaning</div><div class="sub">Ocoee · (407) 505-5817</div></div><span class="tag" style="background:#1f6feb">🔁 has site → redesign</span></div>
+  <a class="btn text" href="sms:+14075055817&body=Hey%20Pretty%20by%20Priscilla%20Cleaning!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20I%20saw%20prettybypriscilla.net%20and%20redesigned%20it%20into%20something%20sharper%20for%20your%20cleaning%20business%20%E2%80%94%20free%20to%20look%20at.%20Want%20me%20to%20send%20it%20over%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('946',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="947">
+  <div class="hd"><span class="n">33</span><div style="flex:1"><div class="biz">BJK Cleaning Service &amp; Housekeeping Ocoee</div><div class="sub">Ocoee · (407) 583-8840</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+14075838840&body=Hi!%20Is%20this%20BJK%20Cleaning%20Service%20%26%20Housekeeping%20Ocoee%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20noticed%20you%20don't%20have%20a%20website%20yet%2C%20so%20I%20actually%20built%20you%20a%20quick%20one%20to%20show%20what%20it%20could%20look%20like%20for%20your%20cleaning%20business.%20Want%20me%20to%20send%20it%3F%20Free%2C%20no%20catch%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('947',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="949">
+  <div class="hd"><span class="n">34</span><div style="flex:1"><div class="biz">Velura Clean</div><div class="sub">Ocoee · (352) 673-2169</div></div><span class="tag" style="background:#1f6feb">🔁 has site → redesign</span></div>
+  <a class="btn text" href="sms:+13526732169&body=Hey%20Velura%20Clean!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20I%20saw%20veluraclean.com%20and%20redesigned%20it%20into%20something%20sharper%20for%20your%20cleaning%20business%20%E2%80%94%20free%20to%20look%20at.%20Want%20me%20to%20send%20it%20over%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('949',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="950">
+  <div class="hd"><span class="n">35</span><div style="flex:1"><div class="biz">Evans Cleaning Co.</div><div class="sub">Ocoee · (689) 350-5757</div></div><span class="tag" style="background:#1f6feb">🔁 has site → redesign</span></div>
+  <a class="btn text" href="sms:+16893505757&body=Hi!%20Is%20this%20Evans%20Cleaning%20Co.%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20came%20across%20your%20website%20(evanscleaning.org)%20and%20actually%20put%20together%20a%20cleaner%2C%20more%20modern%20version%20for%20you%2C%20just%20to%20show%20you.%20Want%20a%20quick%20look%3F%20No%20charge%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('950',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="951">
+  <div class="hd"><span class="n">36</span><div style="flex:1"><div class="biz">The Clean Captains</div><div class="sub">Ocoee · (321) 320-7153</div></div><span class="tag" style="background:#1f6feb">🔁 has site → redesign</span></div>
+  <a class="btn text" href="sms:+13213207153&body=Hey%20The%20Clean%20Captains!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20I%20saw%20thecleancaptains.com%20and%20redesigned%20it%20into%20something%20sharper%20for%20your%20cleaning%20business%20%E2%80%94%20free%20to%20look%20at.%20Want%20me%20to%20send%20it%20over%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('951',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="952">
+  <div class="hd"><span class="n">37</span><div style="flex:1"><div class="biz">Preeminent Cleaning</div><div class="sub">Ocoee · (407) 455-0795</div></div><span class="tag" style="background:#1f6feb">🔁 has site → redesign</span></div>
+  <a class="btn text" href="sms:+14074550795&body=Hi!%20Is%20this%20Preeminent%20Cleaning%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20came%20across%20your%20website%20(preeminentcleaning.com)%20and%20actually%20put%20together%20a%20cleaner%2C%20more%20modern%20version%20for%20you%2C%20just%20to%20show%20you.%20Want%20a%20quick%20look%3F%20No%20charge%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('952',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="953">
+  <div class="hd"><span class="n">38</span><div style="flex:1"><div class="biz">Caring Maids Cleaning Services</div><div class="sub">Ocoee · (321) 230-0775</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+13212300775&body=Hey%20Caring%20Maids%20Cleaning%20Services!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20Couldn't%20find%20a%20website%20for%20your%20cleaning%20business%2C%20so%20I%20put%20one%20together%20to%20show%20you%20%E2%80%94%20free.%20Want%20a%20quick%20look%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('953',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="959">
+  <div class="hd"><span class="n">39</span><div style="flex:1"><div class="biz">Horizon West Cleaning Services LLC</div><div class="sub">Horizon West · (407) 866-3203</div></div><span class="tag" style="background:#1f6feb">🔁 has site → redesign</span></div>
+  <a class="btn text" href="sms:+14078663203&body=Hi!%20Is%20this%20Horizon%20West%20Cleaning%20Services%20LLC%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20came%20across%20your%20website%20(horizonwestcleaning.com)%20and%20actually%20put%20together%20a%20cleaner%2C%20more%20modern%20version%20for%20you%2C%20just%20to%20show%20you.%20Want%20a%20quick%20look%3F%20No%20charge%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('959',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="961">
+  <div class="hd"><span class="n">40</span><div style="flex:1"><div class="biz">Infinity Cleaning Solutions FL</div><div class="sub">Horizon West · (321) 754-3617</div></div><span class="tag" style="background:#1f6feb">🔁 has site → redesign</span></div>
+  <a class="btn text" href="sms:+13217543617&body=Hey%20Infinity%20Cleaning%20Solutions%20FL!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20I%20saw%20infinitycleaningsolutionsfl.com%20and%20redesigned%20it%20into%20something%20sharper%20for%20your%20cleaning%20business%20%E2%80%94%20free%20to%20look%20at.%20Want%20me%20to%20send%20it%20over%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('961',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="2852">
+  <div class="hd"><span class="n">41</span><div style="flex:1"><div class="biz">Oviedo House Cleaners</div><div class="sub"> · (321) 444-5359</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+13214445359&body=Hi!%20Is%20this%20Oviedo%20House%20Cleaners%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20noticed%20you%20don't%20have%20a%20website%20yet%2C%20so%20I%20actually%20built%20you%20a%20quick%20one%20to%20show%20what%20it%20could%20look%20like%20for%20your%20cleaning%20business.%20Want%20me%20to%20send%20it%3F%20Free%2C%20no%20catch%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('2852',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="2853">
+  <div class="hd"><span class="n">42</span><div style="flex:1"><div class="biz">Rock Star Cleaning</div><div class="sub">Longwood · (317) 431-0765</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+13174310765&body=Hey%20Rock%20Star%20Cleaning!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20Couldn't%20find%20a%20website%20for%20your%20cleaning%20business%2C%20so%20I%20put%20one%20together%20to%20show%20you%20%E2%80%94%20free.%20Want%20a%20quick%20look%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('2853',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="2854">
+  <div class="hd"><span class="n">43</span><div style="flex:1"><div class="biz">Angie's Commercial Cleaning LLC</div><div class="sub">Longwood · (321) 370-4207</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+13213704207&body=Hi!%20Is%20this%20Angie's%20Commercial%20Cleaning%20LLC%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20noticed%20you%20don't%20have%20a%20website%20yet%2C%20so%20I%20actually%20built%20you%20a%20quick%20one%20to%20show%20what%20it%20could%20look%20like%20for%20your%20cleaning%20business.%20Want%20me%20to%20send%20it%3F%20Free%2C%20no%20catch%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('2854',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="2855">
+  <div class="hd"><span class="n">44</span><div style="flex:1"><div class="biz">Lety.Mixed Cleaning LLC</div><div class="sub"> · (407) 923-7749</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+14079237749&body=Hey%20Lety.Mixed%20Cleaning%20LLC!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20Couldn't%20find%20a%20website%20for%20your%20cleaning%20business%2C%20so%20I%20put%20one%20together%20to%20show%20you%20%E2%80%94%20free.%20Want%20a%20quick%20look%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('2855',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="2856">
+  <div class="hd"><span class="n">45</span><div style="flex:1"><div class="biz">A to Z Cleaning Company of Orlando</div><div class="sub">Lake Mary · (407) 491-9370</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+14074919370&body=Hi!%20Is%20this%20A%20to%20Z%20Cleaning%20Company%20of%20Orlando%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20noticed%20you%20don't%20have%20a%20website%20yet%2C%20so%20I%20actually%20built%20you%20a%20quick%20one%20to%20show%20what%20it%20could%20look%20like%20for%20your%20cleaning%20business.%20Want%20me%20to%20send%20it%3F%20Free%2C%20no%20catch%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('2856',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="2857">
+  <div class="hd"><span class="n">46</span><div style="flex:1"><div class="biz">Happi Homes Cleaning LLC</div><div class="sub"> · (407) 928-2847</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+14079282847&body=Hey%20Happi%20Homes%20Cleaning%20LLC!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20Couldn't%20find%20a%20website%20for%20your%20cleaning%20business%2C%20so%20I%20put%20one%20together%20to%20show%20you%20%E2%80%94%20free.%20Want%20a%20quick%20look%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('2857',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="2858">
+  <div class="hd"><span class="n">47</span><div style="flex:1"><div class="biz">Darrins Angels Cleaning Services</div><div class="sub"> · (407) 430-2234</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+14074302234&body=Hi!%20Is%20this%20Darrins%20Angels%20Cleaning%20Services%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20noticed%20you%20don't%20have%20a%20website%20yet%2C%20so%20I%20actually%20built%20you%20a%20quick%20one%20to%20show%20what%20it%20could%20look%20like%20for%20your%20cleaning%20business.%20Want%20me%20to%20send%20it%3F%20Free%2C%20no%20catch%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('2858',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="2859">
+  <div class="hd"><span class="n">48</span><div style="flex:1"><div class="biz">Maid Squad Cleaning LLC</div><div class="sub">Sanford · (407) 364-9680</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+14073649680&body=Hey%20Maid%20Squad%20Cleaning%20LLC!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20Couldn't%20find%20a%20website%20for%20your%20cleaning%20business%2C%20so%20I%20put%20one%20together%20to%20show%20you%20%E2%80%94%20free.%20Want%20a%20quick%20look%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('2859',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="2860">
+  <div class="hd"><span class="n">49</span><div style="flex:1"><div class="biz">Let’s Sparkle House Cleaning</div><div class="sub">Sanford · (321) 246-8781</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+13212468781&body=Hi!%20Is%20this%20Let%E2%80%99s%20Sparkle%20House%20Cleaning%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20noticed%20you%20don't%20have%20a%20website%20yet%2C%20so%20I%20actually%20built%20you%20a%20quick%20one%20to%20show%20what%20it%20could%20look%20like%20for%20your%20cleaning%20business.%20Want%20me%20to%20send%20it%3F%20Free%2C%20no%20catch%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('2860',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="2861">
+  <div class="hd"><span class="n">50</span><div style="flex:1"><div class="biz">Ledesma Cleaning Services</div><div class="sub"> · (917) 406-9184</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+19174069184&body=Hey%20Ledesma%20Cleaning%20Services!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20Couldn't%20find%20a%20website%20for%20your%20cleaning%20business%2C%20so%20I%20put%20one%20together%20to%20show%20you%20%E2%80%94%20free.%20Want%20a%20quick%20look%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('2861',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="2862">
+  <div class="hd"><span class="n">51</span><div style="flex:1"><div class="biz">Childs Cleaning Services</div><div class="sub">Clermont · (860) 634-2762</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+18606342762&body=Hi!%20Is%20this%20Childs%20Cleaning%20Services%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20noticed%20you%20don't%20have%20a%20website%20yet%2C%20so%20I%20actually%20built%20you%20a%20quick%20one%20to%20show%20what%20it%20could%20look%20like%20for%20your%20cleaning%20business.%20Want%20me%20to%20send%20it%3F%20Free%2C%20no%20catch%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('2862',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="2863">
+  <div class="hd"><span class="n">52</span><div style="flex:1"><div class="biz">Sierra's Handyman Services LLC | Cleaning Services</div><div class="sub">Sanford · (386) 848-3964</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+13868483964&body=Hey%20Sierra's%20Handyman%20Services%20LLC%20%7C%20Cleaning%20Services!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20Couldn't%20find%20a%20website%20for%20your%20cleaning%20business%2C%20so%20I%20put%20one%20together%20to%20show%20you%20%E2%80%94%20free.%20Want%20a%20quick%20look%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('2863',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="2864">
+  <div class="hd"><span class="n">53</span><div style="flex:1"><div class="biz">Bmartinez’s cleaning services LLC</div><div class="sub">Apopka · (689) 203-3996</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+16892033996&body=Hi!%20Is%20this%20Bmartinez%E2%80%99s%20cleaning%20services%20LLC%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20noticed%20you%20don't%20have%20a%20website%20yet%2C%20so%20I%20actually%20built%20you%20a%20quick%20one%20to%20show%20what%20it%20could%20look%20like%20for%20your%20cleaning%20business.%20Want%20me%20to%20send%20it%3F%20Free%2C%20no%20catch%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('2864',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="2865">
+  <div class="hd"><span class="n">54</span><div style="flex:1"><div class="biz">Lety's Cleaning Company</div><div class="sub">Apopka · (407) 272-5694</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+14072725694&body=Hey%20Lety's%20Cleaning%20Company!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20Couldn't%20find%20a%20website%20for%20your%20cleaning%20business%2C%20so%20I%20put%20one%20together%20to%20show%20you%20%E2%80%94%20free.%20Want%20a%20quick%20look%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('2865',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="2866">
+  <div class="hd"><span class="n">55</span><div style="flex:1"><div class="biz">Master Reis Solutions</div><div class="sub"> · (407) 684-5994</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+14076845994&body=Hi!%20Is%20this%20Master%20Reis%20Solutions%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20noticed%20you%20don't%20have%20a%20website%20yet%2C%20so%20I%20actually%20built%20you%20a%20quick%20one%20to%20show%20what%20it%20could%20look%20like%20for%20your%20cleaning%20business.%20Want%20me%20to%20send%20it%3F%20Free%2C%20no%20catch%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('2866',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="2867">
+  <div class="hd"><span class="n">56</span><div style="flex:1"><div class="biz">Pro Alliance Cleaning Group</div><div class="sub"> · (407) 922-1107</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+14079221107&body=Hey%20Pro%20Alliance%20Cleaning%20Group!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20Couldn't%20find%20a%20website%20for%20your%20cleaning%20business%2C%20so%20I%20put%20one%20together%20to%20show%20you%20%E2%80%94%20free.%20Want%20a%20quick%20look%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('2867',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="2868">
+  <div class="hd"><span class="n">57</span><div style="flex:1"><div class="biz">Mom and Dad's Vacation Home Cleaning LLC</div><div class="sub"> · (407) 719-6609</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+14077196609&body=Hi!%20Is%20this%20Mom%20and%20Dad's%20Vacation%20Home%20Cleaning%20LLC%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20noticed%20you%20don't%20have%20a%20website%20yet%2C%20so%20I%20actually%20built%20you%20a%20quick%20one%20to%20show%20what%20it%20could%20look%20like%20for%20your%20cleaning%20business.%20Want%20me%20to%20send%20it%3F%20Free%2C%20no%20catch%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('2868',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="2869">
+  <div class="hd"><span class="n">58</span><div style="flex:1"><div class="biz">Wellbeing Solutions Service</div><div class="sub"> · (407) 342-9780</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+14073429780&body=Hey%20Wellbeing%20Solutions%20Service!%20Wagner%20here%2C%20local%20in%20Winter%20Garden.%20Couldn't%20find%20a%20website%20for%20your%20cleaning%20business%2C%20so%20I%20put%20one%20together%20to%20show%20you%20%E2%80%94%20free.%20Want%20a%20quick%20look%3F">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('2869',this)">✓ Sent</button>
+</div>
+<div class="card" data-id="2870">
+  <div class="hd"><span class="n">59</span><div style="flex:1"><div class="biz">SunSpring LLC</div><div class="sub">Winter Garden · (407) 917-5724</div></div><span class="tag" style="background:#238636">🆕 no site</span></div>
+  <a class="btn text" href="sms:+14079175724&body=Hi!%20Is%20this%20SunSpring%20LLC%3F%20I'm%20Wagner%20%E2%80%94%20I'm%20local%20here%20in%20the%20Winter%20Garden%20area.%20I%20noticed%20you%20don't%20have%20a%20website%20yet%2C%20so%20I%20actually%20built%20you%20a%20quick%20one%20to%20show%20what%20it%20could%20look%20like%20for%20your%20cleaning%20business.%20Want%20me%20to%20send%20it%3F%20Free%2C%20no%20catch%20%F0%9F%99%82">📱 Text this lead</a>
+  <button class="btn done" onclick="toggle('2870',this)">✓ Sent</button>
+</div>
+<script>
+function key(id){return 'sent_'+id}
+function toggle(id,btn){var k=key(id),v=!localStorage.getItem(k);if(v)localStorage.setItem(k,'1');else localStorage.removeItem(k);btn.closest('.card').classList.toggle('sent',v);upd()}
+function upd(){var c=document.querySelectorAll('.card').length,d=document.querySelectorAll('.card.sent').length;document.getElementById('count').textContent=d+' / '+c+' enviados';}
+document.querySelectorAll('.card').forEach(function(c){if(localStorage.getItem(key(c.dataset.id)))c.classList.add('sent')});
+upd();
+</script></body></html>
